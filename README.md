@@ -14,7 +14,7 @@
 <!--Intro start-->
 - 🔭 I'm currently working on **EduAI Platform** an integrated virtual educational campus with AI assistant.
 
-- 🌱 I'm currently learning React and Node.js.
+- 🌱 I'm currently learning Angular and Node.js.
 
 - 📚 Third-year Software Development student at Insituto de Estudios Superiores(IES-Santa Fe)
 
@@ -26,7 +26,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,nodejs,postgres,spring,redis,java,js,linux,mysql,postman,react,ts,java&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,docker,nodejs,postgres,spring,redis,java,js,linux,mysql,postman,angular,ts,java&perline=14" />
   </a>
 </p>
 
