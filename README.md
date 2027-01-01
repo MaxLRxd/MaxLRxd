@@ -12,24 +12,37 @@
 
 
 <!--Intro start-->
-- 🔭 I'm currently working on **EduAI Platform** an integrated virtual educational campus with AI assistant.
+- 🔭 I'm currently working on **EduAI Platform** an integrated virtual educational campus with AI assistant. I'm also working on **KiosquitodoApp** an windows native app for businesses.
 
-- 🌱 I'm currently learning Angular and Node.js.
+- 🌱 I'm currently learning Rust and different ways to work with AI.
 
-- 📚 Third-year Software Development student at Insituto de Estudios Superiores(IES-Santa Fe)
+- 🎓 **Higher Technician in Software Development**, graduated from Instituto de Estudios Superiores (IES Santa Fe)
 
 - 📫 Feel free to reach me out **maximorojas002@gmail.com**
 <!--Intro end-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## Technologies I Work With 👩‍💻
 <!--tech stack icons-->
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,nodejs,postgres,spring,redis,java,js,linux,mysql,postman,angular,ts,java&perline=14" />
-  </a>
-</p>
-
+<div align="center">
+ 
+**Languages**
+ 
+<img src="https://skillicons.dev/icons?i=java,js,ts,python,rust" alt="Java, JavaScript, TypeScript, Python, Rust" />
+ 
+**Frameworks & Runtimes**
+ 
+<img src="https://skillicons.dev/icons?i=spring,nodejs,angular,svelte,tailwind" alt="Spring, Node.js, Angular, Svelte, Tailwind CSS" />
+ 
+**Databases**
+ 
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" alt="PostgreSQL, MySQL, Redis" />
+ 
+**Tools**
+ 
+<img src="https://skillicons.dev/icons?i=git,docker,linux,postman" alt="Git, Docker, Linux, Postman" />
+ 
+</div>
+ 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ### Featured Projects 🚀
@@ -54,6 +67,26 @@
 
 > **Stack:** React · Spring Boot · MySQL · JWT · Redis · Docker · SMTP services
 
+### 💰 [KiosquitodoApp](https://github.com/MaxLRxd/KiosquitodoApp) *(In Progress)*
+
+[![Repo](https://img.shields.io/badge/Repository-181717?style=flat&logo=github)](https://github.com/MaxLRxd/KiosquitodoApp)
+[![Stage](https://img.shields.io/badge/status-in%20development-yellow)]()
+
+> Desktop app for managing a small shop: point of sale with barcode scanner, inventory, payment reconciliation
+with the Mercado Pago API, cash closing and finances.
+
+> **Stack:** Tauri v2 (Rust), Svelte 5/SvelteKit, TypeScript, Tailwind CSS, SQLite.
+
+### 🛒 [Lana & Lino - e-commerce ]([https://github.com/MaxLRxd/RDAM](https://github.com/MaxLRxd/lana-y-lino-tp-programacion2))
+
+[![Repo](https://img.shields.io/badge/Repository-181717?style=flat&logo=github)](https://github.com/MaxLRxd/lana-y-lino-tp-programacion2)
+[![Stage](https://img.shields.io/badge/stage-MVP-orange)]()
+
+> An e-commerce website developed as a project for a course in my degree program. It enables product catalog viewing, user management, an online purchasing process, and product administration—all within the same site.
+
+> **Stack:** JavaScript · HTML · CSS · MySQL · Node.js
+
+
 ### 🏨 [OpenLodge](https://github.com/Acevedo-Alan/Acevedo-DiPasquale-Rojas-OPENLODGE)
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=flat&logo=github)](https://github.com/Acevedo-Alan/Acevedo-DiPasquale-Rojas-OPENLODGE)
@@ -62,6 +95,7 @@
 > Responsibe web for lodging management developed as an institutional project at IES Santa Fe.
 
 > **Stack:** Vanilla JavaScript · HTML · CSS · Spring Boot · MySQL
+
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
@@ -82,4 +116,3 @@
     <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/>
   </a>
 </p>
-
