@@ -77,7 +77,7 @@ with the Mercado Pago API, cash closing and finances.
 
 > **Stack:** Tauri v2 (Rust), Svelte 5/SvelteKit, TypeScript, Tailwind CSS, SQLite.
 
-### 🛒 [Lana & Lino - e-commerce ]([https://github.com/MaxLRxd/RDAM](https://github.com/MaxLRxd/lana-y-lino-tp-programacion2))
+### 🛒 [Lana & Lino - e-commerce ](https://github.com/MaxLRxd/lana-y-lino-tp-programacion2)
 
 [![Repo](https://img.shields.io/badge/Repository-181717?style=flat&logo=github)](https://github.com/MaxLRxd/lana-y-lino-tp-programacion2)
 [![Stage](https://img.shields.io/badge/stage-MVP-orange)]()
